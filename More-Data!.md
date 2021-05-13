@@ -1,1 +1,2 @@
 ![Star Trek's Data ](https://m.media-amazon.com/images/M/MV5BZTE0YThhZTAtY2JkYi00MDYyLTkyNjYtMDk0ZDFjOTAxOWZlXkEyXkFqcGdeQXVyMzQ2MDUxMTg@._V1_UY268_CR86,0,182,268_AL_.jpg)
+image credit:  [IMDB | Data's Day](https://www.imdb.com/title/tt0708697/)
