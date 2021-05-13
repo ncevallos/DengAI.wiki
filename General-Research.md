@@ -1,6 +1,6 @@
 ### Collaborations 
 
-* [ https://medium.com/anne-kerrs-blog/using-git-and-github-for-team-collaboration-e761e7c00281](Using Git and GitHub for Team Collaboration by Anne Kerrs)
+* [Using Git and GitHub for Team Collaboration by Anne Kerrs](https://medium.com/anne-kerrs-blog/using-git-and-github-for-team-collaboration-e761e7c00281)
 
 
 ### Learning 
