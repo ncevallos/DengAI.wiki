@@ -14,4 +14,5 @@ image credit: [The Wander Theory | Iquitos, Peru](https://thewandertheory.com/iq
 
 
 ![San Juan, Puerto Rico](https://www.furniturelightingdecor.com/sites/lightinganddecormag/files/styles/max_1300x1300/public/2019-08/Fernando%20Rodriguez%20Old%20San%20Juan%201.jpg?)
+
 image credit:  [Fernando Rodriguez contributor to Furniture Lighting & Decor | San Juan, Puerto Rico](https://www.furniturelightingdecor.com/opportunity-designers-lifetime-historic-home-old-san-juan)
