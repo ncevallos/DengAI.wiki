@@ -6,7 +6,8 @@ Subject Matter Expert:  [Karla Spuldaro, Software Developer IBM](https://www.lin
 
 **Additional links provided:**
  
-[Elyra AI Pipeline examples (including JFK data analysis)](https://github.com/elyra-ai/examples)
-COVID-19 notebooks pipeline: https://github.com/CODAIT/covid-notebooks 
-IBM datasets to explore: https://developer.ibm.com/exchanges/data/all/
+•  [Elyra AI Pipeline examples (including JFK data analysis)](https://github.com/elyra-ai/examples)
+•  [COVID-19 notebooks pipeline](https://github.com/CODAIT/covid-notebooks)
+•  [IBM Datasets to explore](https://developer.ibm.com/exchanges/data/all/)
+
 IBM academic initiative (access to cloud resources, data science courses, etc): https://www.ibm.com/academic/home
