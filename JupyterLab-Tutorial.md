@@ -13,3 +13,5 @@ Subject Matter Expert:  [Karla Spuldaro, Software Developer IBM](https://www.lin
 •  [IBM Datasets to explore](https://developer.ibm.com/exchanges/data/all/)
 
 •  [IBM academic initiative (access to cloud resources, data science courses, etc.)](https://www.ibm.com/academic/home)
+
+Karla and IBM's Center of Open Source Data & AI Technologies would appreciate feedback of the JupyterLab and Elyra debugging platform. Your feedbacks are greatly appreciated. Please speak up! Help her team improve this technology for all to use. 
