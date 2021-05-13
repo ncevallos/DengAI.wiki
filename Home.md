@@ -1,3 +1,3 @@
 # Welcome to the FIU Data Science DengAI wiki!
 
-![Iquitos, Peru](https://www.google.com/imgres?imgurl=https%3A%2F%2Fthewandertheory.com%2Fwp-content%2Fuploads%2F2019%2F07%2FBelen-Market-in-Iquitos-Peru.jpeg&imgrefurl=https%3A%2F%2Fthewandertheory.com%2Fiquitos-peru%2F&tbnid=dRuzkSa_CPvpzM&vet=12ahUKEwj7tYDH2MXwAhUJOa0KHZR-DvQQMygJegUIARDnAQ..i&docid=HIgapbcp6WVZYM&w=1100&h=825&q=iquitos%20peru&ved=2ahUKEwj7tYDH2MXwAhUJOa0KHZR-DvQQMygJegUIARDnAQ?wid=750)
+[https://thewandertheory.com/iquitos-peru/](Iquitos, Peru)
