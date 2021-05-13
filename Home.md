@@ -10,9 +10,9 @@ The FIU Data Science team are learning how to evaluate the NOAA climate data to 
 
 ![Iquitos, Peru](https://thewandertheory.com/wp-content/uploads/2019/07/Belen-Market-in-Iquitos-Peru.jpeg?wid=750)
 
-image credit: [https://thewandertheory.com/iquitos-peru/](The Wander Theory)
+image credit: [The Wander Theory](https://thewandertheory.com/iquitos-peru/)
 
 
 ![San Juan, Puerto Rico](https://www.furniturelightingdecor.com/sites/lightinganddecormag/files/styles/max_1300x1300/public/2019-08/Fernando%20Rodriguez%20Old%20San%20Juan%201.jpg?)
 
-image credit:  [https://www.furniturelightingdecor.com/opportunity-designers-lifetime-historic-home-old-san-juan](Fernando Rodriguez contributor to Furniture Lighting & Decor)
+image credit:  [Fernando Rodriguez contributor to Furniture Lighting & Decor](https://www.furniturelightingdecor.com/opportunity-designers-lifetime-historic-home-old-san-juan)
