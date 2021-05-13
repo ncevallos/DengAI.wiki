@@ -11,4 +11,5 @@ Subject Matter Expert:  [Karla Spuldaro, Software Developer IBM](https://www.lin
 •  [COVID-19 notebooks pipeline](https://github.com/CODAIT/covid-notebooks)
 
 •  [IBM Datasets to explore](https://developer.ibm.com/exchanges/data/all/)
+
 •  [IBM academic initiative (access to cloud resources, data science courses, etc.)](https://www.ibm.com/academic/home)
