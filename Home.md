@@ -1,3 +1,4 @@
 # Welcome to the FIU Data Science DengAI wiki!
 
-[https://thewandertheory.com/iquitos-peru/](Iquitos, Peru)
+![Iquitos, Peru](https://thewandertheory.com/wp-content/uploads/2019/07/Belen-Market-in-Iquitos-Peru.jpeg)
+
