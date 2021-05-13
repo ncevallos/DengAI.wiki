@@ -13,4 +13,4 @@ FIU undergrad and graduate students interested in learning about the new #sexy a
 1. Win a data science competition. 
 
 # How we are using Git Wiki. 
-The FIU DATA SCIENCE wiki will be house our documentation for any subject matter experts (SMEs), research for competitions, and other relevant information. 
+The FIU DATA SCIENCE wiki will house our documentation for any subject matter experts (SMEs), research for competitions, and other relevant information. 
